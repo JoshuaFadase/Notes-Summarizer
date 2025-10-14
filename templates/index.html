@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Note Summarizer</title>
+    <style>
+        body {font-family: Arial; margin: 40px; max-width: 600px; }
+        textarea { width: 100%; height: 150px; padding: 10px; }
+        button { marin-top: 10px; padding: 10px 20px; }
+        h2 { color: #333; }
+        p { background: #f4f4f4; padding: 10px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h2>Note Summarizer</h2>
+    <form method="POST">
+        <textarea name="notes" placeholder="Paste your notes here..."></textarea>
+        <br>
+        <button type="submit">Summarize</button>
+    </form>
+    {% if summary %}
+        <h3>Summary:</h3>
+        <p>{{ summary }}</p>
+    {% endif %}
+</body>
+</html>
